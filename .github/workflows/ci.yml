@@ -16,3 +16,5 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
+      - name: Generated stickers are up to date
+        run: npm run stickers && git diff --exit-code

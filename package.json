@@ -1,9 +1,10 @@
 {
-  "name": "jelly-stickers",
-  "version": "0.0.0",
+  "name": "petit-stickers",
+  "version": "0.1.0",
   "description": "Die-cut stickers whose pieces wobble, drag and share a gooey paper rim computed live in WebGL. No dependencies.",
   "keywords": [
     "sticker",
+    "chinese",
     "jelly",
     "soft-body",
     "webgl",
@@ -11,15 +12,17 @@
     "react",
     "svg"
   ],
-  "license": "MIT",
+  "license": "(MIT AND LicenseRef-Petit-Stickers-Artwork)",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/pentaoa/jelly-stickers.git"
+    "url": "git+https://github.com/pentaoa/petit-stickers.git"
   },
   "type": "module",
   "sideEffects": false,
   "files": [
-    "dist"
+    "dist",
+    "svg",
+    "LICENSE-STICKERS"
   ],
   "exports": {
     ".": {
@@ -29,7 +32,16 @@
     "./react": {
       "types": "./dist/react.d.ts",
       "default": "./dist/react.js"
-    }
+    },
+    "./stickers": {
+      "types": "./dist/stickers/index.d.ts",
+      "default": "./dist/stickers/index.js"
+    },
+    "./stickers/*": {
+      "types": "./dist/stickers/*.d.ts",
+      "default": "./dist/stickers/*.js"
+    },
+    "./svg/*": "./svg/*"
   },
   "peerDependencies": {
     "react": ">=18"
@@ -40,6 +52,7 @@
     }
   },
   "scripts": {
+    "stickers": "node scripts/build-stickers.mjs",
     "build": "rm -rf dist && tsc",
     "check": "tsc --noEmit",
     "prepublishOnly": "npm run build"

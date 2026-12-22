@@ -1,0 +1,56 @@
+{
+  "width": 1560,
+  "height": 896,
+  "pieces": [
+    {
+      "id": "hua",
+      "file": "01-hua.svg",
+      "kind": "glyph",
+      "x": 117,
+      "y": 241,
+      "w": 539,
+      "h": 534,
+      "cx": 392.64,
+      "cy": 513.94,
+      "z": 2
+    },
+    {
+      "id": "yuan",
+      "file": "02-yuan.svg",
+      "kind": "glyph",
+      "x": 699,
+      "y": 291,
+      "w": 531,
+      "h": 506,
+      "cx": 957.38,
+      "cy": 543.68,
+      "z": 1
+    },
+    {
+      "id": "sprout",
+      "file": "03-sprout.svg",
+      "kind": "doodle",
+      "x": 569,
+      "y": 85,
+      "w": 286,
+      "h": 202,
+      "cx": 712.47,
+      "cy": 163.3,
+      "z": 3,
+      "attach": "hua"
+    },
+    {
+      "id": "flower",
+      "file": "04-flower.svg",
+      "kind": "doodle",
+      "x": 1243,
+      "y": 549,
+      "w": 185,
+      "h": 185,
+      "cx": 1333.82,
+      "cy": 646.29,
+      "z": 4,
+      "attach": "yuan"
+    }
+  ]
+}

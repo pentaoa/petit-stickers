@@ -1,0 +1,44 @@
+{
+  "width": 908,
+  "height": 908,
+  "pieces": [
+    {
+      "id": "xin",
+      "file": "01-xin.svg",
+      "kind": "glyph",
+      "x": 129,
+      "y": 223,
+      "w": 547,
+      "h": 532,
+      "cx": 396.88,
+      "cy": 484.53,
+      "z": 1
+    },
+    {
+      "id": "sparkle",
+      "file": "02-sparkle.svg",
+      "kind": "doodle",
+      "x": 96,
+      "y": 138,
+      "w": 127,
+      "h": 127,
+      "cx": 159.5,
+      "cy": 201.79,
+      "z": 2,
+      "attach": "xin"
+    },
+    {
+      "id": "leaf",
+      "file": "03-leaf.svg",
+      "kind": "doodle",
+      "x": 677,
+      "y": 507,
+      "w": 118,
+      "h": 146,
+      "cx": 738.05,
+      "cy": 577.24,
+      "z": 3,
+      "attach": "xin"
+    }
+  ]
+}

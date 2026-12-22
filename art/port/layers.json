@@ -1,0 +1,56 @@
+{
+  "width": 1576,
+  "height": 980,
+  "pieces": [
+    {
+      "id": "gang",
+      "file": "01-gang.svg",
+      "kind": "glyph",
+      "x": 118,
+      "y": 269,
+      "w": 559,
+      "h": 541,
+      "cx": 408.73,
+      "cy": 536.2,
+      "z": 2
+    },
+    {
+      "id": "kou",
+      "file": "02-kou.svg",
+      "kind": "glyph",
+      "x": 705,
+      "y": 323,
+      "w": 533,
+      "h": 506,
+      "cx": 971.59,
+      "cy": 577.1,
+      "z": 1
+    },
+    {
+      "id": "sailboat",
+      "file": "03-sailboat.svg",
+      "kind": "doodle",
+      "x": 829,
+      "y": 90,
+      "w": 225,
+      "h": 197,
+      "cx": 947.06,
+      "cy": 207.27,
+      "z": 3,
+      "attach": "kou"
+    },
+    {
+      "id": "wave",
+      "file": "04-wave.svg",
+      "kind": "doodle",
+      "x": 1191,
+      "y": 691,
+      "w": 251,
+      "h": 183,
+      "cx": 1317.41,
+      "cy": 794.36,
+      "z": 4,
+      "attach": "kou"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "width": 2164,
+  "height": 896,
+  "pieces": [
+    {
+      "id": "shi",
+      "file": "01-shi.svg",
+      "kind": "glyph",
+      "x": 177,
+      "y": 202,
+      "w": 626,
+      "h": 538,
+      "cx": 483.93,
+      "cy": 484.2,
+      "z": 3
+    },
+    {
+      "id": "gong",
+      "file": "02-gong.svg",
+      "kind": "glyph",
+      "x": 829,
+      "y": 243,
+      "w": 499,
+      "h": 509,
+      "cx": 1092.12,
+      "cy": 503.04,
+      "z": 2
+    },
+    {
+      "id": "zhong",
+      "file": "03-zhong.svg",
+      "kind": "glyph",
+      "x": 1352,
+      "y": 190,
+      "w": 490,
+      "h": 535,
+      "cx": 1597.89,
+      "cy": 446.07,
+      "z": 1
+    },
+    {
+      "id": "cone",
+      "file": "04-cone.svg",
+      "kind": "doodle",
+      "x": 1742,
+      "y": 553,
+      "w": 228,
+      "h": 232,
+      "cx": 1863.06,
+      "cy": 696.62,
+      "z": 4,
+      "attach": "zhong"
+    },
+    {
+      "id": "wrench",
+      "file": "05-wrench.svg",
+      "kind": "doodle",
+      "x": 744,
+      "y": 95,
+      "w": 232,
+      "h": 145,
+      "cx": 860.88,
+      "cy": 177.56,
+      "z": 5,
+      "attach": "gong"
+    }
+  ]
+}

@@ -3,7 +3,7 @@
 import { useEffect, useRef, type HTMLAttributes, type Ref } from "react";
 import { mount, type Mounted, type Sticker, type Tuning } from "./index.js";
 
-export type JellyStickerProps = Omit<HTMLAttributes<HTMLSpanElement>, "children"> & {
+export type PetitStickerProps = Omit<HTMLAttributes<HTMLSpanElement>, "children"> & {
   sticker: Sticker;
   /** False: it only plays its entrance, for stickers inside links and buttons. */
   interactive?: boolean;
@@ -14,7 +14,7 @@ export type JellyStickerProps = Omit<HTMLAttributes<HTMLSpanElement>, "children"
   handle?: Ref<Mounted>;
 };
 
-export function JellySticker({ sticker, interactive = true, tuning, ready = true, handle, style, ...rest }: JellyStickerProps) {
+export function PetitSticker({ sticker, interactive = true, tuning, ready = true, handle, style, ...rest }: PetitStickerProps) {
   const host = useRef<HTMLSpanElement>(null);
   const mounted = useRef<Mounted>(null);
   const gate = useRef<{ promise: Promise<void>; open: () => void }>(null);

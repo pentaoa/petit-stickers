@@ -1,4 +1,6 @@
-# jelly-stickers
+# petit-stickers
+
+<p><img src="svg/hello.svg" width="200" alt="你好"> <img src="svg/garden.svg" width="180" alt="花园"> <img src="svg/wip.svg" width="220" alt="施工中"></p>
 
 [中文](README.zh-CN.md)
 
@@ -6,28 +8,41 @@ Die-cut stickers that behave like jelly. Each character or doodle is its own sof
 
 WebGL, about 6.5 KB gzipped, no dependencies. Plain JavaScript and React.
 
-> **Status:** in development, not on npm yet. A set of SVG stickers will ship with the package.
+> **Status:** in development, not on npm yet.
 
 ## Use
 
 ```js
-import { mount } from "jelly-stickers";
+import { mount } from "petit-stickers";
+import { hello } from "petit-stickers/stickers/hello";
 
-const live = mount(document.querySelector("#hello"), sticker);
+const live = mount(document.querySelector("#hello"), hello);
 live.play();                 // drop in again
 live.tune({ damping: 5 });   // wobble for longer
 live.destroy();
 ```
 
 ```jsx
-import { JellySticker } from "jelly-stickers/react";
+import { PetitSticker } from "petit-stickers/react";
+import { hello } from "petit-stickers/stickers/hello";
 
-<JellySticker sticker={sticker} style={{ width: 240 }} />
+<PetitSticker sticker={hello} style={{ width: 240 }} />
 ```
 
 The sticker fills the width of its element; pick whatever size suits the page.
 
-### Options
+## Stickers
+
+<!-- stickers -->
+<table>
+<tr><td align="center"><img src="svg/hello.svg" width="150" alt="你好"><br><code>hello</code></td><td align="center"><img src="svg/garden.svg" width="150" alt="花园"><br><code>garden</code></td><td align="center"><img src="svg/port.svg" width="150" alt="港口"><br><code>port</code></td><td align="center"><img src="svg/read.svg" width="150" alt="读完啦"><br><code>read</code></td></tr>
+<tr><td align="center"><img src="svg/lost.svg" width="150" alt="404 走丢了"><br><code>lost</code></td><td align="center"><img src="svg/fresh.svg" width="150" alt="新"><br><code>fresh</code></td><td align="center"><img src="svg/wip.svg" width="150" alt="施工中"><br><code>wip</code></td></tr>
+</table>
+<!-- /stickers -->
+
+Import them one by one, as above, or together from `petit-stickers/stickers`. For a still image, use the finished file: `petit-stickers/svg/hello.svg`.
+
+## Options
 
 | Option | Default | |
 |---|---|---|
@@ -65,4 +80,4 @@ Draw the pieces without a rim or shadow. Use SVG with `width`, `height` and `vie
 
 ## Licence
 
-Code: [MIT](LICENSE). The bundled stickers will have their own licence.
+Code: [MIT](LICENSE). Sticker artwork: [free to use, including commercially, but not to resell or repackage as a collection](LICENSE-STICKERS).

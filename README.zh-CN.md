@@ -1,4 +1,6 @@
-# jelly-stickers
+# petit-stickers
+
+<p><img src="svg/hello.svg" width="200" alt="你好"> <img src="svg/garden.svg" width="180" alt="花园"> <img src="svg/wip.svg" width="220" alt="施工中"></p>
 
 [English](README.md)
 
@@ -6,28 +8,41 @@
 
 基于 WebGL，压缩后约 6.5 KB，无依赖，支持原生 JavaScript 和 React。
 
-> **状态：** 开发中，还没有发布到 npm。正式版会附带一套 SVG 贴纸。
+> **状态：** 开发中，还没有发布到 npm。
 
 ## 用法
 
 ```js
-import { mount } from "jelly-stickers";
+import { mount } from "petit-stickers";
+import { hello } from "petit-stickers/stickers/hello";
 
-const live = mount(document.querySelector("#hello"), sticker);
+const live = mount(document.querySelector("#hello"), hello);
 live.play();                 // 重新入场
 live.tune({ damping: 5 });   // 多晃一会儿
 live.destroy();
 ```
 
 ```jsx
-import { JellySticker } from "jelly-stickers/react";
+import { PetitSticker } from "petit-stickers/react";
+import { hello } from "petit-stickers/stickers/hello";
 
-<JellySticker sticker={sticker} style={{ width: 240 }} />
+<PetitSticker sticker={hello} style={{ width: 240 }} />
 ```
 
 贴纸会撑满所在元素的宽度，大小由你决定。
 
-### 选项
+## 贴纸
+
+<!-- stickers -->
+<table>
+<tr><td align="center"><img src="svg/hello.svg" width="150" alt="你好"><br><code>hello</code></td><td align="center"><img src="svg/garden.svg" width="150" alt="花园"><br><code>garden</code></td><td align="center"><img src="svg/port.svg" width="150" alt="港口"><br><code>port</code></td><td align="center"><img src="svg/read.svg" width="150" alt="读完啦"><br><code>read</code></td></tr>
+<tr><td align="center"><img src="svg/lost.svg" width="150" alt="404 走丢了"><br><code>lost</code></td><td align="center"><img src="svg/fresh.svg" width="150" alt="新"><br><code>fresh</code></td><td align="center"><img src="svg/wip.svg" width="150" alt="施工中"><br><code>wip</code></td></tr>
+</table>
+<!-- /stickers -->
+
+可以像上面那样单独引入，也可以从 `petit-stickers/stickers` 一起引入。只要静态图的话，直接用成品文件：`petit-stickers/svg/hello.svg`。
+
+## 选项
 
 | 选项 | 默认值 | 说明 |
 |---|---|---|
@@ -52,4 +67,4 @@ React 里的 `handle` 是一个 ref，拿到的就是 `mount` 返回的对象。
 
 ## 授权
 
-代码采用 [MIT](LICENSE)，附带的贴纸会使用单独的许可。
+代码采用 [MIT](LICENSE)，贴纸图案采用[单独的许可](LICENSE-STICKERS)：可以免费使用，包括商业项目；不能转卖，也不能做成素材合集再分发。

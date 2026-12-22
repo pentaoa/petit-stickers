@@ -1,0 +1,23 @@
+Sticker Artwork Licence
+
+Copyright (c) 2026 pentaoa
+
+This licence covers the sticker artwork in this package: the files in art/ and
+svg/, and the drawings embedded in src/stickers/ and dist/stickers/. The code is
+under the MIT licence in LICENSE.
+
+You may, free of charge and without attribution:
+- use the stickers in personal and commercial websites, apps, documents, videos
+  and other works;
+- recolour, animate or otherwise modify them for those works;
+- include them, unmodified or modified, in the source code of those works.
+
+You may not:
+- sell or redistribute the stickers, modified or not, on their own or as part of
+  a sticker, icon or stock-art collection. Mirroring or forking this package with
+  this licence included is fine;
+- claim the original stickers as your own work or register them as a trademark.
+
+The artwork was drawn with the help of an AI model. It is provided "as is",
+without warranty of any kind, and the copyright holder is not liable for any
+claim or damages arising from its use.
